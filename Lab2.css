@@ -1,0 +1,233 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+/* ===== Header / Banner ===== */
+.header {
+    background-color: #2196f3;
+    color: white;
+    padding: 30px;
+    
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.header .student-name {
+    font-size: 20px;
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+.header .student-id {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Navigation */
+.nav {
+    margin-top: 15px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Content Section ===== */
+.container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* About HTML title */
+.container h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Highlight box */
+.highlight {
+    background-color: #fff3e0;
+    border-left: 5px solid #ff9800;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    color: #e65100;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Paragraph */
+.container p {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* Image */
+.container img {
+    width: 200px;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Image source text */
+.source {
+    font-size: 14px;
+    margin-top: 8px;
+    font-style: italic;
+}
+/* ===== Reset & base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    padding: 20px;
+    color: #333;
+}
+
+/* ===== Main container ===== */
+.wrapper {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* ===== Headings ===== */
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* ===== Grade text ===== */
+.grade {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* ===== Buttons ===== */
+button {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+button:hover {
+    background-color: #0b5ed7;
+}
+
+/* Send button */
+.send-btn {
+    background-color: #4caf50;
+    width: 100%;
+    font-size: 16px;
+}
+
+.send-btn:hover {
+    background-color: #43a047;
+}
+
+/* ===== Text styles ===== */
+.red-text {
+    color: red;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* ===== Ordered list ===== */
+ol {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+/* ===== Contact form ===== */
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #4caf50;
+}
+
+/* ===== Table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+thead {
+    background-color: #1976d2;
+    color: white;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #e3f2fd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+/* Grade highlight */
+.grade-a {
+    color: green;
+    font-weight: bold;
+}
